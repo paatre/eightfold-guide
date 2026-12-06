@@ -197,6 +197,13 @@ then the moves: each with reps, seconds or metres, and what it's done with, from
 sandbag and the wall ball to the gym's kettlebells, rower, barbells and
 machines. Give it a name and save it to start it again later.
 
+Start typing a move's name to pick it from the suggestions, or tap the arrow
+in the field for the whole list: the plan's exercises, and moves from your
+saved timers and earlier timer workouts. A move from the plan fills in its
+usual amount and unit, such as 1000 m for a run, and is logged under the
+plan's own name, so it lines up with your planned sessions. A move that isn't
+on the list can be typed as it is.
+
 - **EMOM** (every minute on the minute): the moves take turns, one a minute,
   so two moves alternate odd and even minutes. The screen shows the minute's
   move in large type, what's left of the minute, and the next minute's move.
