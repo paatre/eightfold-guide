@@ -227,6 +227,12 @@ before each minute, round (after a rest) or the end, with a longer beep and a vi
 change; music keeps playing alongside. The screen stays on, and the live heart
 rate shows with a strap. **Stop** ends early, after asking.
 
+To keep the beeps from interrupting other audio on the phone, such as a story
+or a call, turn on **Mute sounds** from the ⋮ menu on Today. The timer then
+only vibrates at each change. It stays muted until you turn it off, even after
+closing the app; while it's on, the speaker button at the top of the timer
+shows it, and one tap turns the sounds back on.
+
 At the end, an AMRAP asks for the reps of a round you didn't finish. **Save to
 log** logs it as a workout outside the plan: each move with its sets, reps and
 load, the heart rate, and the result, such as *6 rounds + 3*, with each round's
