@@ -20,6 +20,7 @@ The screenshots show [demo mode](#demo-mode), so the data in them is made up.
 - [Import from a watch](#import-from-a-watch)
 - [Progress](#progress)
 - [Benchmarks](#benchmarks)
+- [EMOM / AMRAP timer](#emom--amrap-timer)
 - [Race simulator](#race-simulator)
 - [Goal splits](#goal-splits)
 - [Heart rate](#heart-rate)
@@ -103,8 +104,19 @@ session as planned takes three taps: effort, then Save.
   metres and time for runs. **More fields and notes** shows the rest.
 - **Add set** adds a row for a ramp, such as 2 reps at 60 kg, 2 at 70 and 1
   at 80. Untick an exercise you skipped.
+- **In each hand** marks a weight held in each hand, such as two 10 kg
+  dumbbells, so the log reads "@ 2 × 10 kg". It's on already where the workout
+  says so, such as a timer workout with two dumbbells, and otherwise under
+  **More fields and notes**. In a workout outside the plan, the exercise's
+  planned line changes with it.
 - With a heart rate strap connected, the live heart rate shows at the top and
   **Record heart rate** saves it with the log.
+- On a run, or any outdoor session, **Record run** uses the phone's GPS for
+  live pace and distance, with your heart rate too if the strap is on. It keeps
+  going with the screen off and the phone in a pocket, under a "Recording your
+  run" notification. **Stop recording** fills in the run's time and distance;
+  the session then shows your average pace. Only distance and pace are kept,
+  never the route. Leaving the form while recording asks first.
 
 The session then shows what you logged, your effort and, if recorded, your
 average and max heart rate and time in each zone. **Edit log** changes it;
@@ -176,6 +188,60 @@ simulator.
 Record tests such as a SkiErg 1000 m time or a 5-rep deadlift: the eight
 stations, 1 and 5 km runs and the main lifts, or anything else you name. Each
 exercise shows its latest and best result, and a trend once it has two.
+
+## EMOM / AMRAP timer
+
+The timer button on Today opens your saved timers, with how each went last
+time, and **New timer**. Choose the type and the minutes (or rounds and rest),
+then the moves: each with reps, seconds or metres, and what it's done with, from bodyweight, dumbbells, the
+sandbag and the wall ball to the gym's kettlebells, rower, barbells and
+machines. Give it a name and save it to start it again later.
+
+- **EMOM** (every minute on the minute): the moves take turns, one a minute,
+  so two moves alternate odd and even minutes. The screen shows the minute's
+  move in large type, what's left of the minute, and the next minute's move.
+- **AMRAP** (as many rounds as possible): the moves make up a round. Tap
+  **Round done** at the end of each; the screen shows the time left, the round
+  you're on and the last round's time, and the end lists every round's time.
+- **Rounds** (rounds for time): a set number of rounds of the moves, with rest
+  between them. Tap **Round done** at the end of each; the rest then counts
+  down with the next round's moves shown, and beeps 3, 2, 1 before it starts.
+  The screen shows the round you're on, the total time and this round's time,
+  and the end lists every round's time, rest left out.
+
+**Alternate with…** on a move adds another that takes turns with it by round,
+such as push-ups in rounds 1, 3 and 5 and burpees in rounds 2 and 4. In an EMOM
+a round is one pass through the moves; in an AMRAP or rounds it's a round of
+them. Each
+alternate is logged as its own exercise, with the sets it came up.
+
+After **Start** there are 10 seconds to get ready. Beeps count down 3, 2, 1
+before each minute, round (after a rest) or the end, with a longer beep and a vibration on the
+change; music keeps playing alongside. The screen stays on, and the live heart
+rate shows with a strap. **Stop** ends early, after asking.
+
+At the end, an AMRAP asks for the reps of a round you didn't finish. **Save to
+log** logs it as a workout outside the plan: each move with its sets, reps and
+load, the heart rate, and the result, such as *6 rounds + 3*, with each round's
+time. Pick the effort and save. A saved timer then shows *Last time: 6 rounds +
+3*.
+
+### Starting from the plan
+
+The plan's EMOMs, home circuits and compromised runs have a **Start timer**
+button on their card. It opens the timer set up as planned: the moves with
+their reps or distance and the plan's load, such as *Walking lunges, 2 ×
+10 kg*. Change the minutes, rounds, rest or reps for today's run; the plan
+stays as it is. A warm-up or a lift before or after the rounds isn't in the
+timer.
+
+**Save to log** then opens that session's log form, filled in from the run:
+each move with the sets it came up, the heart rate, and the result as the
+note. A move that never came up is left unticked, and the rest of the session
+is as planned. A move added on the day isn't one of the session's exercises,
+so it isn't logged. Running a logged session's timer again replaces what was
+logged of its timed moves. Leaving the form without saving keeps nothing, and the session
+stays planned.
 
 ## Race simulator
 
